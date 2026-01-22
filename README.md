@@ -1,4 +1,4 @@
-# Wumpus World (Model-Based) Agent — Python
+# Wumpus World Agent
 
 This repo contains:
 
